@@ -10,7 +10,7 @@
                 <h5>Quick Links</h5>
                 <ul class="list-unstyled">
                     <li><a href="index.php">Home</a></li>
-                    <li><a href="lawyers.php">Find Lawyers</a></li>
+                    <li><a href="lawyers.php">Find Lawyers</a> </li>
                     <li><a href="login.php">Login</a></li>
                 </ul>
             </div>
